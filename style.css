@@ -1,0 +1,29 @@
+ @font-face {
+    font-family: 'Helvetica';
+    src: url(../fonts/Helvetica-Bold.woff);
+}
+
+body {
+  font-family: my-cool-font, sans-serif;
+  background-color: red;
+}
+
+.title {
+    font-size: 82px;
+    border-width: 2px;
+    border-style: dotted;
+    border-color: black;
+
+}
+
+.container{
+    padding: 50px;
+    flex-direction: column;
+    display: flex;
+}  
+
+h2{
+    border-width: 2px;
+    border-style: dotted;
+    border-color: black;
+}
